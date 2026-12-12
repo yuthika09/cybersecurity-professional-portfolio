@@ -1,0 +1,138 @@
+# Yuthika Brijlal | Cybersecurity Portfolio
+
+![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-blue)
+![Security Operations](https://img.shields.io/badge/Security-Operations-red)
+![IAM](https://img.shields.io/badge/Identity-Management-purple)
+![GRC](https://img.shields.io/badge/Governance-Risk%20%26%20Compliance-green)
+
+## Professional Profile
+
+IT Intern with practical experience in
+enterprise cybersecurity operations,
+endpoint security, identity and access
+management, cybersecurity awareness
+and technical administration within
+a healthcare environment.
+
+Currently pursuing a Bachelor of Commerce
+in Information and Technology Management,
+with a completed Bachelor of Information
+Science degree.
+
+Career interests include cybersecurity
+analysis, security operations, identity
+security and information security.
+
+## Core Competencies
+
+- Security monitoring and threat triage
+- Endpoint detection and response
+- Process tree analysis
+- Security detection investigation
+- Incident documentation and escalation
+- Identity and access management
+- Multi-factor authentication administration
+- Cybersecurity awareness development
+- Cybersecurity policy gap analysis
+- Secure remote access
+- Email security evidence review
+
+## Technical Skills
+
+### Hands-On Professional Experience
+
+| Technology | Experience |
+|---|---|
+| CrowdStrike Falcon | EDR monitoring and investigation |
+| Microsoft Entra ID | Identity administration |
+| Active Directory | Account administration |
+| Microsoft Authenticator | MFA administration |
+| FortiClient VPN | Secure remote access |
+| SQL | Database record maintenance |
+| Microsoft Windows | Endpoint configuration |
+
+### Indirect Technology Exposure
+
+| Technology | Experience |
+|---|---|
+| Mimecast | Review of email security evidence provided by authorised administrators |
+
+### Additional Technical Skills
+
+- Java programming
+- Microsoft Power BI
+- Microsoft Excel
+- Database management
+- Systems analysis
+- Information management
+
+## Portfolio Directory
+
+| Section | Description |
+|---|---|
+| [01 - Security Operations](./01-security-operations) | Security monitoring and investigation methodology |
+| [02 - Cybersecurity Investigations](./02-cybersecurity-investigations) | Security investigations and analytical experience |
+| [03 - Identity and Access Management](./03-identity-access-management) | Enterprise identity administration |
+| [04 - Technical Case Studies](./04-technical-case-studies) | Technical administration and security-related experience |
+| [05 - Projects](./05-projects) | Cybersecurity awareness and improvement initiatives |
+| [06 - Professional Achievements](./06-professional-achievements) | Professional development and achievements |
+| [07 - Practical Labs](./07-practical-labs) | Cybersecurity training and simulated investigations |
+| [08 - Certifications](./08-certifications) | Certifications and professional learning |
+
+## Featured Investigations
+
+- Credential phishing investigation
+- Phishing email investigation
+- Unauthorised software detection
+- Privileged account investigation
+- Daily security monitoring and threat triage
+- Endpoint threat and process tree analysis
+- Security documentation and incident escalation
+
+## Featured Projects
+
+- Cybersecurity awareness initiatives
+- Departmental cybersecurity awareness
+- Cybersecurity policy review and gap analysis
+- Microsoft Authenticator security awareness
+- Security alert notification improvement proposal
+
+## Certifications and Training
+
+- Microsoft Certified: Power BI Data Analyst Associate
+- Microsoft Certified: Azure Fundamentals
+- Cisco Junior Cybersecurity Analyst Career Path
+- FNB App Academy Full-Stack Development
+
+## Professional Development
+
+- CompTIA Security+ preparation
+- Fortinet cybersecurity training
+- Security operations practical labs
+- Continuous cybersecurity learning
+
+## Career Interests
+
+- Cybersecurity Analyst
+- Security Operations Centre Analyst
+- Information Security Analyst
+- Identity and Access Management Analyst
+- Security Operations Analyst
+
+## Portfolio Disclaimer
+
+This portfolio documents professional
+experience, personal learning, proposed
+improvements and simulated practical labs.
+
+Simulated scenarios and general methodologies
+are distinguished from actual workplace
+investigations.
+
+Confidential organisational information,
+production security evidence, employee
+identities, credentials and internal
+infrastructure details have been excluded.
+
+This portfolio does not represent an official
+publication of my employer.
