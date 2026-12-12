@@ -1,4 +1,4 @@
-# Yuthika Brijlal | Cybersecurity Portfolio
+# Yuthika Brijlal | Internship (Cybersecurity) Portfolio
 
 ![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-blue)
 ![Security Operations](https://img.shields.io/badge/Security-Operations-red)
