@@ -119,6 +119,23 @@ security and information security.
 - Identity and Access Management Analyst
 - Security Operations Analyst
 
+## Cybersecurity Workflows & Security Diagrams
+
+A collection of eight visual security workflows
+demonstrating technical investigation methodologies,
+security operations and cybersecurity risk assessment.
+
+- SOC Investigation Workflow
+- Phishing Incident Response
+- MFA Administration Workflow
+- EDR Detection Lifecycle
+- Process Tree Analysis
+- Account Compromise Response
+- VPN Troubleshooting Workflow
+- Cybersecurity Risk Matrix
+
+[View Security Diagrams & Workflows](cybersecurity-portfolio-main/11-security-diagrams/README.md)
+
 ## Portfolio Disclaimer
 
 This portfolio documents professional
