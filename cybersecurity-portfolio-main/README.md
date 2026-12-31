@@ -50,6 +50,7 @@ security and information security.
 | FortiClient VPN | Secure remote access |
 | SQL | Database record maintenance |
 | Microsoft Windows | Endpoint configuration |
+| FortiAnalyzer | Security log monitoring and analysis |
 
 ### Indirect Technology Exposure
 
