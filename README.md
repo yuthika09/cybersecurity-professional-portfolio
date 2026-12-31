@@ -36,17 +36,9 @@ security and information security.
 
 ## Core Competencies
 
-- Security monitoring and threat triage
-- Endpoint detection and response
-- Process tree analysis
-- Security detection investigation
-- Incident documentation and escalation
-- Identity and access management
-- Multi-factor authentication administration
-- Cybersecurity awareness development
-- Cybersecurity policy gap analysis
-- Secure remote access
-- Email security evidence review
+<p align="center">
+  <img src="./competency-map.svg" alt="Cybersecurity competency map covering security operations, identity management, governance, network security and enterprise IT" width="100%"/>
+</p>
 
 ## Technical Skills
 
