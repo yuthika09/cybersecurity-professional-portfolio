@@ -68,16 +68,18 @@ security and information security.
 
 ## Portfolio Directory
 
+
 | Section | Description |
 |---|---|
-| [01 - Security Operations](./01-security-operations) | Security monitoring and investigation methodology |
-| [02 - Cybersecurity Investigations](./02-cybersecurity-investigations) | Security investigations and analytical experience |
-| [03 - Identity and Access Management](./03-identity-access-management) | Enterprise identity administration |
-| [04 - Technical Case Studies](./04-technical-case-studies) | Technical administration and security-related experience |
-| [05 - Projects](./05-projects) | Cybersecurity awareness and improvement initiatives |
-| [06 - Professional Achievements](./06-professional-achievements) | Professional development and achievements |
-| [07 - Practical Labs](./07-practical-labs) | Cybersecurity training and simulated investigations |
-| [08 - Certifications](./08-certifications) | Certifications and professional learning |
+| [01 - Security Operations](cybersecurity-portfolio-main/01-security-operations/) | Security monitoring and investigation methodology |
+| [02 - Cybersecurity Investigations](cybersecurity-portfolio-main/02-cybersecurity-investigations/) | Security investigations and analytical experience |
+| [03 - Identity and Access Management](cybersecurity-portfolio-main/03-identity-access-management/) | Enterprise identity administration |
+| [04 - Technical Case Studies](cybersecurity-portfolio-main/04-technical-case-studies/) | Technical administration and security-related experience |
+| [05 - Projects](cybersecurity-portfolio-main/05-projects/) | Cybersecurity awareness and improvement initiatives |
+| [06 - Professional Achievements](cybersecurity-portfolio-main/06-professional-achievements/) | Professional development and achievements |
+| [07 - Practical Labs](cybersecurity-portfolio-main/07-practical-labs/) | Cybersecurity training and simulated investigations |
+| [08 - Certifications](cybersecurity-portfolio-main/08-certifications/) | Certifications and professional learning |
+
 
 ## Featured Investigations
 
