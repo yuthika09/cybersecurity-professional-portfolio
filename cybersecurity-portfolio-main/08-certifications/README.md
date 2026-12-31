@@ -12,7 +12,7 @@ and business analytics.
 
 | Certification | Issuer | Date |
 |---|---|---|
-| Power BI Data Analyst Associate (PL-300) | Microsoft | June 2026 |
+| Power BI Data Analyst Associate (PL-300) | Microsoft | July 2026 |
 | Azure Fundamentals (AZ-900) | Microsoft | July 2026 |
 
 ## Completed Technical Training
