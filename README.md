@@ -1,4 +1,7 @@
 # Yuthika Brijlal | Internship (Cybersecurity) Portfolio
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=600&size=25&duration=3500&pause=1000&color=F4B8CF&center=true&vCenter=true&width=750&lines=INITIALISING+SECURITY+PROTOCOL...;ACCESS+GRANTED;YUTHIKA+BRIJLAL;CYBERSECURITY+%7C+SECURITY+OPERATIONS;IDENTITY+%26+ACCESS+MANAGEMENT;THINK+BEFORE+YOU+CLICK" alt="Animated cybersecurity introduction"/>
+</p>
 
 ![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-blue)
 ![Security Operations](https://img.shields.io/badge/Security-Operations-red)
