@@ -26,6 +26,21 @@ Career interests include cybersecurity
 analysis, security operations, identity
 security and information security.
 
+## Professional Milestones
+
+| Achievement | Professional Competency |
+|---|---|
+| 🛡️ Threat Detection | Identified and escalated a credential phishing attempt |
+| 🔐 Identity Security | Assigned enterprise MFA administration responsibilities |
+| 📊 Microsoft PL-300 | Certified Power BI Data Analyst Associate |
+| ☁️ Microsoft AZ-900 | Certified Azure Fundamentals |
+| 🌐 Cisco Cybersecurity | Completed Junior Cybersecurity Analyst Career Path |
+| 📢 Security Awareness | Developed targeted awareness materials for eight departments |
+| 💻 Full-Stack Development | Completed FNB App Academy programme |
+| 🎓 Information Science | Completed Bachelor of Information Science |
+
+[Explore Professional Achievements](cybersecurity-portfolio-main/06-professional-achievements/)
+
 ## Core Competencies
 
 - Security monitoring and threat triage
