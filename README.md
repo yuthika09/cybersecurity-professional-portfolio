@@ -79,6 +79,10 @@ security and information security.
 | [06 - Professional Achievements](cybersecurity-portfolio-main/06-professional-achievements/) | Professional development and achievements |
 | [07 - Practical Labs](cybersecurity-portfolio-main/07-practical-labs/) | Cybersecurity training and simulated investigations |
 | [08 - Certifications](cybersecurity-portfolio-main/08-certifications/) | Certifications and professional learning |
+| [09 - Internship Timeline](cybersecurity-portfolio-main/09-internship-timeline/) | Internship progression and professional development |
+| [10 - Security Documentation](cybersecurity-portfolio-main/10-security-documentation/) | Investigation report templates and detection triage checklists |
+| [11 - Security Diagrams](cybersecurity-portfolio-main/11-security-diagrams/) | Cybersecurity workflows, investigation diagrams and risk assessment |
+
 
 
 ## Featured Investigations
