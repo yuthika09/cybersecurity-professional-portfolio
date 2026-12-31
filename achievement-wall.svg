@@ -1,0 +1,107 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680">
+
+  <style>
+    .heading { font: bold 28px Arial, sans-serif; fill: #F4B8CF; }
+    .subtitle { font: 14px Arial, sans-serif; fill: #AAB5CC; }
+    .name { font: bold 19px Arial, sans-serif; fill: #F4B8CF; }
+    .description { font: 14px Arial, sans-serif; fill: #C6CFE0; }
+    .status { font: bold 12px Arial, sans-serif; fill: #86D9B4; }
+    .symbol { font: bold 12px Arial, sans-serif; fill: #F4B8CF; }
+    .card { fill: #141D31; stroke: #343B55; stroke-width: 1; }
+  </style>
+
+  <rect width="900" height="680" rx="20" fill="#0B1224"/>
+
+  <text x="450" y="43" text-anchor="middle" class="heading">Professional Milestones</text>
+  <text x="450" y="69" text-anchor="middle" class="subtitle">Cybersecurity | Technology | Professional Development</text>
+
+  <!-- Threat Detection -->
+  <g transform="translate(24,94)">
+    <rect width="416" height="128" rx="12" class="card"/>
+    <circle cx="32" cy="30" r="18" fill="#293047"/>
+    <text x="32" y="34" text-anchor="middle" class="symbol">SOC</text>
+    <text x="62" y="36" class="name">Threat Detection</text>
+    <text x="20" y="69" class="description">Credential phishing detection</text>
+    <text x="20" y="88" class="description">and incident escalation</text>
+    <text x="20" y="111" class="status">✓ ACHIEVED</text>
+  </g>
+
+  <!-- Identity Security -->
+  <g transform="translate(460,94)">
+    <rect width="416" height="128" rx="12" class="card"/>
+    <circle cx="32" cy="30" r="18" fill="#293047"/>
+    <text x="32" y="34" text-anchor="middle" class="symbol">IAM</text>
+    <text x="62" y="36" class="name">Identity Security</text>
+    <text x="20" y="69" class="description">Enterprise identity and access</text>
+    <text x="20" y="88" class="description">management and MFA administration</text>
+    <text x="20" y="111" class="status">✓ ACHIEVED</text>
+  </g>
+
+  <!-- Power BI -->
+  <g transform="translate(24,238)">
+    <rect width="416" height="128" rx="12" class="card"/>
+    <circle cx="32" cy="30" r="18" fill="#293047"/>
+    <text x="32" y="34" text-anchor="middle" class="symbol">BI</text>
+    <text x="62" y="36" class="name">Microsoft PL-300</text>
+    <text x="20" y="69" class="description">Power BI Data Analyst Associate</text>
+    <text x="20" y="88" class="description">July 2026</text>
+    <text x="20" y="111" class="status">✓ CERTIFIED</text>
+  </g>
+
+  <!-- Azure -->
+  <g transform="translate(460,238)">
+    <rect width="416" height="128" rx="12" class="card"/>
+    <circle cx="32" cy="30" r="18" fill="#293047"/>
+    <text x="32" y="34" text-anchor="middle" class="symbol">AZ</text>
+    <text x="62" y="36" class="name">Microsoft AZ-900</text>
+    <text x="20" y="69" class="description">Microsoft Azure Fundamentals</text>
+    <text x="20" y="88" class="description">July 2026</text>
+    <text x="20" y="111" class="status">✓ CERTIFIED</text>
+  </g>
+
+  <!-- Cisco -->
+  <g transform="translate(24,382)">
+    <rect width="416" height="128" rx="12" class="card"/>
+    <circle cx="32" cy="30" r="18" fill="#293047"/>
+    <text x="32" y="34" text-anchor="middle" class="symbol">NET</text>
+    <text x="62" y="36" class="name">Cisco Cybersecurity</text>
+    <text x="20" y="69" class="description">Junior Cybersecurity Analyst</text>
+    <text x="20" y="88" class="description">Career Path</text>
+    <text x="20" y="111" class="status">✓ COMPLETED</text>
+  </g>
+
+  <!-- Security Awareness -->
+  <g transform="translate(460,382)">
+    <rect width="416" height="128" rx="12" class="card"/>
+    <circle cx="32" cy="30" r="18" fill="#293047"/>
+    <text x="32" y="34" text-anchor="middle" class="symbol">SEC</text>
+    <text x="62" y="36" class="name">Security Awareness</text>
+    <text x="20" y="69" class="description">Targeted cybersecurity materials</text>
+    <text x="20" y="88" class="description">for eight departments</text>
+    <text x="20" y="111" class="status">✓ ACHIEVED</text>
+  </g>
+
+  <!-- Full Stack -->
+  <g transform="translate(24,526)">
+    <rect width="416" height="128" rx="12" class="card"/>
+    <circle cx="32" cy="30" r="18" fill="#293047"/>
+    <text x="32" y="34" text-anchor="middle" class="symbol">DEV</text>
+    <text x="62" y="36" class="name">Full-Stack Development</text>
+    <text x="20" y="69" class="description">FNB App Academy</text>
+    <text x="20" y="88" class="description">2025</text>
+    <text x="20" y="111" class="status">✓ COMPLETED</text>
+  </g>
+
+  <!-- Degree -->
+  <g transform="translate(460,526)">
+    <rect width="416" height="128" rx="12" class="card"/>
+    <circle cx="32" cy="30" r="18" fill="#293047"/>
+    <text x="32" y="34" text-anchor="middle" class="symbol">BIS</text>
+    <text x="62" y="36" class="name">Information Science</text>
+    <text x="20" y="69" class="description">Bachelor of Information Science</text>
+    <text x="20" y="88" class="description">University of South Africa</text>
+    <text x="20" y="111" class="status">✓ GRADUATED</text>
+  </g>
+
+</svg>
