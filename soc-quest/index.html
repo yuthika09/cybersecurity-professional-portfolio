@@ -1,0 +1,947 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOC Quest | Yuthika Brijlal</title>
+<style>
+:root {
+  --bg: #080e1d;
+  --panel: #111b2f;
+  --border: #29344b;
+  --pink: #f4b8cf;
+  --text: #e5eaf4;
+  --muted: #98a6bf;
+  --green: #86d9b4;
+  --red: #fb8395;
+  --amber: #eac47e;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+}
+button, select { font: inherit; }
+button {
+  cursor: pointer;
+  transition: .2s;
+}
+button:focus-visible, select:focus-visible {
+  outline: 2px solid var(--pink);
+  outline-offset: 3px;
+}
+button:disabled { opacity: .5; cursor: default; }
+header {
+  border-bottom: 1px solid var(--border);
+  background: #0c1426;
+  padding: 22px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.brand {
+  color: var(--pink);
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+.sub { color: var(--muted); font-size: 13px; }
+main { max-width: 1450px; margin: auto; padding: 24px; }
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 22px;
+}
+h1, h2, h3 { color: var(--pink); margin-top: 0; }
+.hero {
+  max-width: 760px;
+  margin: 45px auto;
+  padding: 42px;
+}
+.hero h1 { font-size: 44px; line-height: 1.15; }
+.eyebrow {
+  color: var(--pink);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.levels {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 12px;
+  margin: 24px 0;
+}
+.level {
+  background: #19253b;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 20px 12px;
+  border-radius: 12px;
+  text-align: left;
+}
+.level:hover, .level.selected {
+  border-color: var(--pink);
+  background: #282439;
+}
+.level strong { display: block; color: var(--pink); }
+.level small { color: var(--muted); }
+.primary {
+  background: var(--pink);
+  color: #161421;
+  border: 0;
+  padding: 13px 22px;
+  border-radius: 9px;
+  font-weight: 750;
+}
+.primary:hover { background: #ffdaea; }
+.secondary {
+  background: #1c283e;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+.secondary:hover { border-color: var(--pink); }
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.stat {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 17px;
+}
+.stat span { color: var(--muted); font-size: 12px; }
+.stat strong {
+  display: block;
+  font-size: 28px;
+  color: var(--pink);
+}
+.workspace {
+  display: grid;
+  grid-template-columns: 265px minmax(0,1fr);
+  gap: 20px;
+}
+.queue { align-self: start; }
+.queue-item {
+  border: 1px solid var(--border);
+  background: #152037;
+  border-radius: 10px;
+  padding: 13px;
+  margin-bottom: 10px;
+}
+.queue-item.active { border-color: var(--pink); }
+.queue-item.complete { opacity: .65; }
+.queue-id { font-size: 11px; color: var(--muted); }
+.severity {
+  display: inline-block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: .7px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  margin: 5px 0;
+}
+.high { color: var(--red); background: #3b2132; }
+.medium { color: var(--amber); background: #352c23; }
+.low, .informational {
+  color: var(--green);
+  background: #17372f;
+}
+.case-heading { font-size: 26px; margin-bottom: 8px; }
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 22px 0 0;
+}
+.tab {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 8px 8px 0 0;
+  padding: 10px 14px;
+}
+.tab.active {
+  color: var(--pink);
+  border-color: var(--pink);
+  background: #22253b;
+}
+.evidence {
+  padding: 20px;
+  background: #090f20;
+  border: 1px solid var(--border);
+  min-height: 175px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: Consolas, monospace;
+  font-size: 13px;
+  margin: 0 0 24px;
+  color: #b9d4cc;
+}
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px;
+  margin: 10px 0 24px;
+}
+.option {
+  border: 1px solid var(--border);
+  background: #18243a;
+  color: var(--text);
+  padding: 13px;
+  text-align: left;
+  border-radius: 9px;
+}
+.option:hover, .option.selected {
+  border-color: var(--pink);
+  background: #29263c;
+  color: var(--pink);
+}
+#feedback {
+  margin-top: 18px;
+  background: #142a2c;
+  border: 1px solid #367568;
+  padding: 18px;
+  border-radius: 10px;
+}
+#feedback.partial {
+  background: #30291e;
+  border-color: #806840;
+}
+.progress {
+  height: 7px;
+  background: #29344b;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+.progress > div {
+  height: 100%;
+  background: var(--pink);
+  transition: width .35s;
+}
+.result-score {
+  font-size: 76px;
+  color: var(--pink);
+  line-height: 1;
+}
+.report { max-width: 850px; margin: 30px auto; }
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+}
+footer {
+  color: var(--muted);
+  text-align: center;
+  font-size: 12px;
+  padding: 25px;
+}
+footer a { color: var(--pink); }
+[hidden] { display: none !important; }
+@media(max-width: 780px) {
+  main { padding: 14px; }
+  .workspace { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: repeat(2,1fr); }
+  .levels, .option-grid { grid-template-columns: 1fr; }
+  .hero { padding: 24px; margin: 12px auto; }
+  .hero h1 { font-size: 34px; }
+  .queue { max-height: 240px; overflow-y: auto; }
+  .case-heading { font-size: 22px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <div class="brand">SOC QUEST</div>
+    <div class="sub">Security Operations Analyst Simulator</div>
+  </div>
+  <div class="sub" style="color:#86d9b4">
+    ● SIMULATION ENVIRONMENT
+  </div>
+</header>
+
+<main>
+
+<section id="welcome" class="hero panel">
+  <div class="eyebrow">Interactive cybersecurity portfolio project</div>
+  <h1>Think like a<br>security analyst.</h1>
+  <p>Investigate security detections, examine technical
+  evidence, assess threats and determine appropriate
+  response actions.</p>
+  <p class="sub">Every investigation uses fictional data.
+  No real systems or employee information are involved.</p>
+
+  <h3>Select difficulty</h3>
+
+  <div class="levels">
+    <button class="level selected" data-level="beginner">
+      <strong>01 — Beginner</strong>
+      <small>Foundational security triage</small>
+    </button>
+    <button class="level" data-level="intermediate">
+      <strong>02 — Intermediate</strong>
+      <small>Identity and endpoint analysis</small>
+    </button>
+    <button class="level" data-level="advanced">
+      <strong>03 — Advanced</strong>
+      <small>Complex investigation decisions</small>
+    </button>
+  </div>
+
+  <button class="primary" id="start">
+    Launch SOC Simulation →
+  </button>
+</section>
+
+<section id="game" hidden>
+
+  <div class="stats">
+    <div class="stat">
+      <span>DETECTIONS REMAINING</span>
+      <strong id="remaining">3</strong>
+    </div>
+    <div class="stat">
+      <span>ANALYST SCORE</span>
+      <strong id="score">0</strong>
+    </div>
+    <div class="stat">
+      <span>DIFFICULTY</span>
+      <strong id="difficulty" style="font-size:18px"></strong>
+    </div>
+    <div class="stat">
+      <span>PROGRESS</span>
+      <strong id="progressText">0%</strong>
+      <div class="progress">
+        <div id="progressBar" style="width:0%"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="workspace">
+
+    <aside class="panel queue">
+      <h3>Detection Queue</h3>
+      <div id="queue"></div>
+    </aside>
+
+    <section class="panel">
+      <div class="eyebrow" id="caseId"></div>
+      <h2 class="case-heading" id="caseTitle"></h2>
+      <div id="severity"></div>
+      <p id="summary"></p>
+
+      <div class="tabs" id="tabs"></div>
+      <pre id="evidence" class="evidence"></pre>
+
+      <h3>01 — Classification</h3>
+      <div id="classification" class="option-grid"></div>
+
+      <h3>02 — Recommended Response</h3>
+      <div id="responses" class="option-grid"></div>
+
+      <button class="primary" id="submit" disabled>
+        Submit Investigation
+      </button>
+
+      <div id="feedback" role="status" hidden></div>
+
+      <button id="next" class="primary" hidden
+        style="margin-top:16px">
+        Next Detection →
+      </button>
+    </section>
+  </div>
+</section>
+
+<section id="report" class="report panel" hidden></section>
+
+</main>
+
+<footer>
+  Designed by Yuthika Brijlal • Educational cybersecurity simulation<br>
+  <a href="https://github.com/yuthika09/cybersecurity-professional-portfolio">
+    Return to Professional Portfolio
+  </a>
+</footer>
+
+<script>
+
+const classificationOptions = [
+  "True Positive",
+  "False Positive",
+  "Benign Positive",
+  "Inconclusive"
+];
+
+const cases = [
+
+  {
+    id: "SOC-001",
+    level: "beginner",
+    title: "Unauthorised Software",
+    severity: "medium",
+    summary:
+      "An endpoint security alert identifies an unapproved document application.",
+    evidence: {
+      "Detection":
+        "Application: ExampleWriter\nPublisher: Verified\nMalware indicators: None observed\nPolicy: Application not approved",
+      "Context":
+        "Employee installed the application without approval.\nSoftware inventory confirms a policy violation.",
+      "Activity":
+        "No suspicious network activity identified.\nApplication activity matches document editing."
+    },
+    answer: "Benign Positive",
+    actions: [
+      "Ignore because no malware was detected",
+      "Remove using authorised procedures and educate the user",
+      "Declare a major ransomware incident"
+    ],
+    correct: 1,
+    explanation:
+      "The alert identifies genuine but non-malicious policy-related activity. Authorised removal and user education are appropriate."
+  },
+
+  {
+    id: "SOC-002",
+    level: "beginner",
+    title: "Suspicious Email",
+    severity: "high",
+    summary:
+      "An employee reports an unexpected email requesting account verification.",
+    evidence: {
+      "Email":
+        "Sender: support@account-check.example\nSubject: Urgent account verification\nLink destination: external-verification.example",
+      "Context":
+        "Sender is not an approved service provider.\nThe destination does not match the claimed organisation.",
+      "User Report":
+        "No link opened.\nNo credentials submitted.\nSecurity team notified."
+    },
+    answer: "True Positive",
+    actions: [
+      "Escalate phishing and coordinate authorised blocking",
+      "Open the link to test it personally",
+      "Delete the report without investigation"
+    ],
+    correct: 0,
+    explanation:
+      "The evidence indicates a phishing attempt, although account compromise has not occurred. Escalation and preventative action are appropriate."
+  },
+
+  {
+    id: "SOC-003",
+    level: "beginner",
+    title: "Unexpected Application Access",
+    severity: "informational",
+    summary:
+      "A user accesses a cloud productivity application for the first time.",
+    evidence: {
+      "Detection":
+        "Application: Cloud Documents\nAuthentication: Successful\nMFA: Successful",
+      "Authentication":
+        "Device: Recognised managed laptop\nLocation: Consistent with normal activity",
+      "Context":
+        "User confirms accessing the application for work.\nNo additional suspicious indicators."
+    },
+    answer: "Benign Positive",
+    actions: [
+      "Immediately disable every user account",
+      "Declare confirmed credential theft",
+      "Document the legitimate activity and close if authorised"
+    ],
+    correct: 2,
+    explanation:
+      "The unusual access occurred, but the evidence supports legitimate business activity. Document the findings before closure."
+  },
+
+  {
+    id: "SOC-004",
+    level: "intermediate",
+    title: "Repeated Authentication Failures",
+    severity: "high",
+    summary:
+      "Multiple failed authentication attempts are followed by a successful sign-in.",
+    evidence: {
+      "Authentication":
+        "Failed attempts: 12\nSuccessful authentication: 1\nDevice: Unrecognised",
+      "Context":
+        "User denies initiating the sign-in.\nSource differs from normal authentication activity.",
+      "Evidence":
+        "Identity alerts indicate possible password compromise.\nAccount impact still under investigation."
+    },
+    answer: "True Positive",
+    actions: [
+      "Close because a successful login occurred",
+      "Escalate and coordinate authorised account containment",
+      "Wait indefinitely for another detection"
+    ],
+    correct: 1,
+    explanation:
+      "Authentication activity and the user's denial provide evidence of unauthorised access. Escalation and authorised containment are justified."
+  },
+
+  {
+    id: "SOC-005",
+    level: "intermediate",
+    title: "Suspicious IP Reputation",
+    severity: "medium",
+    summary:
+      "A sign-in generates a security alert associated with an IP reputation warning.",
+    evidence: {
+      "Detection":
+        "IP reputation: Previously reported\nSign-in status: Success\nMFA: Success",
+      "Context":
+        "Device identity has not been confirmed.\nUser confirmation is unavailable.",
+      "Additional Logs":
+        "No verified account compromise.\nInsufficient evidence to establish legitimacy."
+    },
+    answer: "Inconclusive",
+    actions: [
+      "Close as safe based only on successful MFA",
+      "Confirm malicious activity without evidence",
+      "Continue investigation and validate the user and device"
+    ],
+    correct: 2,
+    explanation:
+      "IP reputation alone cannot confirm compromise. More contextual authentication and device evidence is required."
+  },
+
+  {
+    id: "SOC-006",
+    level: "intermediate",
+    title: "Duplicate Endpoint Alert",
+    severity: "low",
+    summary:
+      "An alert reports suspicious software on a workstation, but the supporting telemetry shows a detection error.",
+    evidence: {
+      "Detection":
+        "Rule: Unauthorised executable\nReported file: ExampleAgent.exe",
+      "Validation":
+        "Verified file is an approved application.\nDetection matched an incorrect file identifier.",
+      "Context":
+        "Security administrator confirms rule error.\nNo matching unauthorised executable exists."
+    },
+    answer: "False Positive",
+    actions: [
+      "Document the verified rule error and escalate for tuning",
+      "Remove the approved security application",
+      "Declare a confirmed malware outbreak"
+    ],
+    correct: 0,
+    explanation:
+      "The rule incorrectly detected a condition that did not occur. Document the false positive and request authorised rule review."
+  },
+
+  {
+    id: "SOC-007",
+    level: "advanced",
+    title: "Suspicious PowerShell Activity",
+    severity: "high",
+    summary:
+      "An endpoint alert reports execution of a script by a service account.",
+    evidence: {
+      "Process Tree":
+        "System Service\n  └── Administrative Agent\n       └── PowerShell\n            └── Script Execution",
+      "Context":
+        "Activity coincides with a maintenance window.\nThe associated change request has not been verified.",
+      "Additional Evidence":
+        "No independently confirmed malicious indicators.\nScript ownership and execution purpose remain unknown."
+    },
+    answer: "Inconclusive",
+    actions: [
+      "Assume safe because PowerShell is legitimate",
+      "Validate the maintenance activity and escalate unresolved concerns",
+      "Immediately declare a confirmed compromise"
+    ],
+    correct: 1,
+    explanation:
+      "PowerShell and service accounts can support legitimate or suspicious activity. Validate the change context and investigate supporting evidence."
+  },
+
+  {
+    id: "SOC-008",
+    level: "advanced",
+    title: "Potential Lateral Movement",
+    severity: "high",
+    summary:
+      "An identity alert reports an unexpected network authentication to an internal resource.",
+    evidence: {
+      "Authentication":
+        "Source: Synthetic workstation A\nDestination: Synthetic server B\nAuthentication: Successful",
+      "Context":
+        "Account is not normally associated with this resource.\nUser denies initiating the activity.",
+      "Correlation":
+        "Additional verified evidence indicates unauthorised account use.\nThe full incident scope remains under investigation."
+    },
+    answer: "True Positive",
+    actions: [
+      "Dismiss because the destination is internal",
+      "Wait for confirmed data loss",
+      "Escalate and coordinate authorised containment and scoping"
+    ],
+    correct: 2,
+    explanation:
+      "Corroborated evidence supports unauthorised account activity. The incident requires escalation, containment and investigation of its scope."
+  },
+
+  {
+    id: "SOC-009",
+    level: "advanced",
+    title: "Privileged Account Activity",
+    severity: "high",
+    summary:
+      "A privileged identity performs an unexpected administrative action.",
+    evidence: {
+      "Identity":
+        "Account type: Administrative\nAction: Configuration change\nAuthentication: Successful",
+      "Change Management":
+        "Approved change request verified.\nTask and execution time match the authorised change.",
+      "Validation":
+        "Authorised administrator confirms activity.\nNo additional suspicious indicators observed."
+    },
+    answer: "Benign Positive",
+    actions: [
+      "Record supporting evidence and close if authorised",
+      "Remove all administrative permissions",
+      "Classify as confirmed privilege abuse"
+    ],
+    correct: 0,
+    explanation:
+      "The privileged action occurred, but it matches a verified authorised change. The alert represents legitimate administrative activity."
+  }
+
+];
+
+let selectedLevel = "beginner";
+let activeCases = [];
+let current = 0;
+let score = 0;
+let chosenClass = null;
+let chosenAction = null;
+let answered = false;
+let results = [];
+
+const $ = id => document.getElementById(id);
+
+document.querySelectorAll(".level").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".level").forEach(b => {
+      b.classList.remove("selected");
+    });
+    button.classList.add("selected");
+    selectedLevel = button.dataset.level;
+  });
+});
+
+$("start").addEventListener("click", startGame);
+$("submit").addEventListener("click", submitInvestigation);
+$("next").addEventListener("click", nextCase);
+
+function startGame() {
+  activeCases = cases.filter(c => c.level === selectedLevel);
+  current = 0;
+  score = 0;
+  results = [];
+  $("welcome").hidden = true;
+  $("report").hidden = true;
+  $("game").hidden = false;
+  $("difficulty").textContent = selectedLevel.toUpperCase();
+  renderCase();
+}
+
+function renderQueue() {
+  $("queue").replaceChildren();
+
+  activeCases.forEach((c, i) => {
+    const item = document.createElement("div");
+
+    item.className = "queue-item" +
+      (i === current && !answered ? " active" : "") +
+      (i < results.length ? " complete" : "");
+
+    const id = document.createElement("div");
+    id.className = "queue-id";
+    id.textContent = c.id;
+
+    const sev = document.createElement("span");
+    sev.className = "severity " + c.severity;
+    sev.textContent = c.severity;
+
+    const name = document.createElement("div");
+    name.textContent = c.title;
+
+    const status = document.createElement("small");
+    status.style.color = "#98a6bf";
+    status.textContent = i < results.length
+      ? "✓ Investigated"
+      : i === current
+      ? "Under investigation"
+      : "Pending";
+
+    item.append(id, sev, name, status);
+    $("queue").append(item);
+  });
+}
+
+function updateStats() {
+  $("score").textContent = score;
+  $("remaining").textContent =
+    activeCases.length - results.length;
+
+  const percent =
+    Math.round(results.length / activeCases.length * 100);
+
+  $("progressText").textContent = percent + "%";
+  $("progressBar").style.width = percent + "%";
+}
+
+function renderOptions(containerId, options, onSelect) {
+  const container = $(containerId);
+  container.replaceChildren();
+
+  options.forEach((option, index) => {
+    const button = document.createElement("button");
+    button.className = "option";
+    button.textContent = option;
+
+    button.addEventListener("click", () => {
+      if (answered) return;
+
+      Array.from(container.children).forEach(b => {
+        b.classList.remove("selected");
+        b.setAttribute("aria-pressed", "false");
+      });
+
+      button.classList.add("selected");
+      button.setAttribute("aria-pressed", "true");
+      onSelect(index);
+
+      $("submit").disabled =
+        chosenClass === null || chosenAction === null;
+    });
+
+    button.setAttribute("aria-pressed", "false");
+    container.append(button);
+  });
+}
+
+function renderCase() {
+  const c = activeCases[current];
+
+  chosenClass = null;
+  chosenAction = null;
+  answered = false;
+
+  $("submit").hidden = false;
+  $("submit").disabled = true;
+  $("feedback").hidden = true;
+  $("next").hidden = true;
+
+  $("caseId").textContent = c.id;
+  $("caseTitle").textContent = c.title;
+  $("summary").textContent = c.summary;
+  $("severity").replaceChildren();
+
+  const badge = document.createElement("span");
+  badge.className = "severity " + c.severity;
+  badge.textContent = c.severity;
+  $("severity").append(badge);
+
+  $("tabs").replaceChildren();
+
+  Object.keys(c.evidence).forEach((label, index) => {
+    const button = document.createElement("button");
+    button.className = "tab" + (index === 0 ? " active" : "");
+    button.textContent = label;
+
+    button.addEventListener("click", () => {
+      document.querySelectorAll(".tab").forEach(b =>
+        b.classList.remove("active")
+      );
+      button.classList.add("active");
+      $("evidence").textContent = c.evidence[label];
+    });
+
+    $("tabs").append(button);
+  });
+
+  $("evidence").textContent =
+    Object.values(c.evidence)[0];
+
+  renderOptions(
+    "classification",
+    classificationOptions,
+    index => chosenClass = classificationOptions[index]
+  );
+
+  renderOptions(
+    "responses",
+    c.actions,
+    index => chosenAction = index
+  );
+
+  renderQueue();
+  updateStats();
+}
+
+function submitInvestigation() {
+  if (answered || chosenClass === null || chosenAction === null) return;
+
+  const c = activeCases[current];
+  const classificationCorrect = chosenClass === c.answer;
+  const actionCorrect = chosenAction === c.correct;
+
+  let points = 0;
+
+  if (classificationCorrect) points += 50;
+  if (actionCorrect) points += 50;
+
+  score += points;
+  answered = true;
+
+  results.push({
+    title: c.title,
+    classificationCorrect,
+    actionCorrect,
+    points
+  });
+
+  $("submit").hidden = true;
+
+  document.querySelectorAll(".option").forEach(button => {
+    button.disabled = true;
+  });
+
+  $("feedback").hidden = false;
+  $("feedback").className = points === 100 ? "" : "partial";
+
+  $("feedback").innerHTML = `
+    <strong style="color:${points === 100 ? "#86d9b4" : "#eac47e"}">
+      ${points === 100 ? "Excellent investigation" : "Investigation feedback"}
+      · +${points} points
+    </strong>
+
+    <p>Classification:
+      ${classificationCorrect ? "Correct" : "Review required"}
+    </p>
+
+    <p>Response:
+      ${actionCorrect ? "Correct" : "Review required"}
+    </p>
+
+    <p><strong>Expected classification:</strong> ${c.answer}</p>
+
+    <p><strong>Recommended response:</strong>
+      ${c.actions[c.correct]}
+    </p>
+
+    <p>${c.explanation}</p>
+  `;
+
+  $("next").hidden = false;
+
+  $("next").textContent =
+    current === activeCases.length - 1
+      ? "View Analyst Report →"
+      : "Next Detection →";
+
+  updateStats();
+  renderQueue();
+}
+
+function nextCase() {
+  if (!answered) return;
+
+  current++;
+
+  if (current >= activeCases.length) {
+    showReport();
+  } else {
+    renderCase();
+  }
+}
+
+function showReport() {
+  $("game").hidden = true;
+  $("report").hidden = false;
+
+  const maximum = activeCases.length * 100;
+  const percentage = Math.round(score / maximum * 100);
+
+  let assessment =
+    percentage === 100 ? "Excellent performance" :
+    percentage >= 75 ? "Strong performance" :
+    percentage >= 50 ? "Developing proficiency" :
+    "Further practice recommended";
+
+  const rows = results.map(result => `
+    <div class="result-row">
+      <div>
+        <strong>${result.title}</strong><br>
+        <small class="sub">
+          Classification: ${result.classificationCorrect ? "Correct" : "Review required"} ·
+          Response: ${result.actionCorrect ? "Correct" : "Review required"}
+        </small>
+      </div>
+      <strong>${result.points}/100</strong>
+    </div>
+  `).join("");
+
+  $("report").innerHTML = `
+    <div class="eyebrow">Simulation complete</div>
+    <h1>Analyst Performance Report</h1>
+
+    <div class="result-score">${percentage}%</div>
+    <h2>${assessment}</h2>
+
+    <p>
+      Difficulty: ${selectedLevel.toUpperCase()}<br>
+      Investigations completed: ${results.length}<br>
+      Total score: ${score}/${maximum}
+    </p>
+
+    <div class="progress">
+      <div style="width:${percentage}%"></div>
+    </div>
+
+    <h3 style="margin-top:25px">Investigation Results</h3>
+
+    ${rows}
+
+    <p class="sub">
+      This simulation measures responses to fictional
+      cybersecurity scenarios. It is not a professional
+      certification or formal competency assessment.
+    </p>
+
+    <button class="primary" id="restart">
+      Play Again
+    </button>
+  `;
+
+  $("restart").addEventListener("click", () => {
+    $("report").hidden = true;
+    $("welcome").hidden = false;
+  });
+}
+
+</script>
+
+</body>
+</html>
