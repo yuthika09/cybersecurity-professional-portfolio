@@ -1,108 +1,44 @@
-# IAM-002 | Active Directory and Microsoft Entra ID Administration
+# Identity and Access Management (IAM)
 
-## Case Overview
+## Overview
 
-| Field | Details |
-|---|---|
-| Case ID | IAM-002 |
-| Period | September 2026 onwards |
-| Category | Identity and Access Management |
-| Technologies | Active Directory and Microsoft Entra ID |
-| Environment | Enterprise Healthcare |
-| Case Type | Professional Experience |
+This section showcases my practical experience in enterprise identity security, account administration and multi-factor authentication within a healthcare environment.
 
-## Objective
+## Case Study Directory
 
-Support secure enterprise account administration,
-identity management and authorised access
-to organisational resources.
+| Reference | Case Study | Focus |
+|---|---|---|
+| IAM-001 | [Multi-Factor Authentication Administration](IAM-001-mfa-administration.md) | MFA registration, troubleshooting and authentication methods |
+| IAM-002 | [Active Directory and Microsoft Entra ID Administration](IAM-002-account-administration.md) | Password resets, account unlocking and account management |
+| IAM-003 | [Identity Security and Account Compromise Response](IAM-003-account-compromise-response.md) | Session revocation, account protection and incident response |
 
-## Professional Responsibilities
+## Technologies
 
-- Perform authorised password resets.
-- Unlock user accounts.
-- Assist with account access recovery.
-- Review user account information.
-- Administer authentication-related requests.
-- Revoke active user sessions where required.
-- Remove devices where appropriate.
-- Assist with account-related troubleshooting.
+- Microsoft Entra ID
+- Active Directory
+- Microsoft Authenticator
+- CrowdStrike Falcon
 
-## Active Directory Administration
+## Core Competencies
 
-Practical experience using Active Directory
-to support enterprise user account management,
-password resets and account unlocking.
-
-## Microsoft Entra ID Administration
-
-Practical experience using Microsoft Entra ID
-to support cloud-based identity administration,
-authentication management, session revocation
-and device-related administrative tasks.
-
-## General Operational Methodology
-
-1. Identify the account-related request.
-2. Locate the relevant user account.
-3. Determine the appropriate authorised action.
-4. Perform the required administrative task.
-5. Assist with restoring authorised user access.
-
-## Security Considerations
-
-- Identity verification
-- Authentication and authorisation
-- Principle of least privilege
-- Secure password management
-- Account takeover prevention
-- Session management
-- Protection of user identities
-- Administrative access control
-
-## Tools and Technologies
-
-| Technology | Purpose |
-|---|---|
-| Active Directory | Enterprise account administration |
-| Microsoft Entra ID | Cloud identity management |
-| Microsoft Authenticator | Authentication support |
-
-## Skills Demonstrated
-
-- Active Directory administration
-- Microsoft Entra ID administration
-- Identity and Access Management
-- User account management
-- Password administration
-- Account recovery
+- Identity and access management
+- Multi-factor authentication administration
 - Authentication troubleshooting
-- Session management
-- Enterprise identity security
+- Secure account recovery
+- User session revocation
+- Identity threat investigation
+- Security incident escalation
+- Administrative documentation
 
 ## Professional Experience
 
-Developed hands-on experience administering
-enterprise user accounts across Active
-Directory and Microsoft Entra ID.
-
-Supported secure account access and performed
-authorised administrative actions within
-a healthcare environment.
-
-## Lessons Learned
-
-Identity management is a fundamental component
-of enterprise cybersecurity.
-
-Effective account administration requires
-appropriate authorisation, secure authentication
-practices and careful handling of administrative
-privileges.
+Since September 2026, I have developed hands-on experience in enterprise identity administration and have handled escalated MFA-related requests requiring authorised administrative access.
 
 ## Confidentiality
 
-User identities, domain information, account
-credentials, administrative permissions and
-internal security configurations have been
-excluded.
+All case studies describe generalised professional experience and educational methodologies. Confidential organisational information, employee identities, credentials and internal security configurations have been excluded.
+
+---
+
+[Return to Main Portfolio](../../README.md)
+
