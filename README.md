@@ -34,6 +34,32 @@ security and information security.
 
 [Explore Professional Achievements](cybersecurity-portfolio-main/06-professional-achievements/)
 
+## Interactive Cybersecurity Project
+
+### SOC Quest — Security Operations Analyst Simulator
+
+An interactive educational cybersecurity simulator designed to demonstrate security operations, threat investigation, analytical decision-making and incident response principles.
+
+**Features**
+- Nine fictional cybersecurity investigations
+- Three difficulty levels
+- Interactive technical evidence analysis
+- Detection classification and response decisions
+- Real-time scoring and performance feedback
+- Final analyst performance report
+
+**Technologies:** HTML, CSS, JavaScript, GitHub Pages
+
+**Development approach:** Personally conceptualised and developed with AI-assisted coding.
+
+<p align="center">
+  <a href="https://yuthika09.github.io/cybersecurity-professional-portfolio/soc-quest/">
+    <img src="https://img.shields.io/badge/PLAY-SOC%20QUEST-F4B8CF?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1224" alt="Play SOC Quest"/>
+  </a>
+</p>
+
+*All scenarios and investigation evidence are fictional and intended for educational purposes.*
+
 ## Core Competencies
 
 <p align="center">
