@@ -1,0 +1,113 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1040" viewBox="0 0 900 1040">
+
+  <style>
+    .title { font: bold 28px Arial, sans-serif; fill: #F4B8CF; }
+    .subtitle { font: 14px Arial, sans-serif; fill: #AAB5CC; }
+    .domain { font: bold 20px Arial, sans-serif; fill: #F4B8CF; }
+    .skill { font: 14px Arial, sans-serif; fill: #D2DAEB; }
+    .node { font: bold 17px Arial, sans-serif; fill: #F4B8CF; }
+    .node-label { font: 12px Arial, sans-serif; fill: #D2DAEB; }
+    .panel { fill: #141D31; stroke: #343B55; stroke-width: 1; }
+    .connection { stroke: #705B83; stroke-width: 2; stroke-dasharray: 5 5; }
+  </style>
+
+  <rect width="900" height="1040" rx="20" fill="#0B1224"/>
+
+  <!-- Header -->
+  <text x="450" y="34" text-anchor="middle" class="subtitle">YUTHIKA BRIJLAL</text>
+  <text x="450" y="70" text-anchor="middle" class="title">Cybersecurity Competency Map</text>
+  <text x="450" y="96" text-anchor="middle" class="subtitle">Professional Experience and Technical Capabilities</text>
+
+  <!-- Map Connections -->
+  <line x1="450" y1="230" x2="220" y2="159" class="connection"/>
+  <line x1="450" y1="230" x2="680" y2="159" class="connection"/>
+  <line x1="450" y1="230" x2="220" y2="302" class="connection"/>
+  <line x1="450" y1="230" x2="680" y2="302" class="connection"/>
+  <line x1="450" y1="230" x2="450" y2="350" class="connection"/>
+
+  <!-- Central Cybersecurity Node -->
+  <circle cx="450" cy="230" r="65" fill="#1E233B" stroke="#F4B8CF" stroke-width="2"/>
+
+  <path d="M450 181 L476 193 V216 Q476 239 450 252 Q424 239 424 216 V193 Z"
+        fill="none" stroke="#F4B8CF" stroke-width="3"/>
+
+  <path d="M437 216 L446 225 L464 206"
+        fill="none" stroke="#86D9B4" stroke-width="3" stroke-linecap="round"/>
+
+  <text x="450" y="274" text-anchor="middle" class="node-label">CYBERSECURITY</text>
+
+  <!-- Security Operations Node -->
+  <circle cx="220" cy="159" r="34" fill="#141D31" stroke="#A67DAF" stroke-width="2"/>
+  <text x="220" y="165" text-anchor="middle" class="node">SOC</text>
+  <text x="220" y="208" text-anchor="middle" class="node-label">Security Operations</text>
+
+  <!-- IAM Node -->
+  <circle cx="680" cy="159" r="34" fill="#141D31" stroke="#A67DAF" stroke-width="2"/>
+  <text x="680" y="165" text-anchor="middle" class="node">IAM</text>
+  <text x="680" y="208" text-anchor="middle" class="node-label">Identity Security</text>
+
+  <!-- Governance Node -->
+  <circle cx="220" cy="302" r="34" fill="#141D31" stroke="#A67DAF" stroke-width="2"/>
+  <text x="220" y="308" text-anchor="middle" class="node">GRC</text>
+  <text x="220" y="351" text-anchor="middle" class="node-label">Governance and Risk</text>
+
+  <!-- Networking Node -->
+  <circle cx="680" cy="302" r="34" fill="#141D31" stroke="#A67DAF" stroke-width="2"/>
+  <text x="680" y="308" text-anchor="middle" class="node">NET</text>
+  <text x="680" y="351" text-anchor="middle" class="node-label">Network Security</text>
+
+  <!-- Enterprise IT Node -->
+  <circle cx="450" cy="350" r="30" fill="#141D31" stroke="#A67DAF" stroke-width="2"/>
+  <text x="450" y="356" text-anchor="middle" class="node">IT</text>
+  <text x="450" y="398" text-anchor="middle" class="node-label">Enterprise IT</text>
+
+  <!-- Security Operations Panel -->
+  <g transform="translate(25,425)">
+    <rect width="850" height="103" rx="12" class="panel"/>
+    <rect x="0" y="13" width="4" height="77" rx="2" fill="#F4B8CF"/>
+    <text x="22" y="31" class="domain">01 | Security Operations</text>
+    <text x="22" y="58" class="skill">CrowdStrike Falcon  •  Endpoint Detection and Response  •  Threat Triage</text>
+    <text x="22" y="82" class="skill">Process Tree Analysis  •  Security Investigations  •  Incident Escalation</text>
+  </g>
+
+  <!-- Identity Security Panel -->
+  <g transform="translate(25,540)">
+    <rect width="850" height="103" rx="12" class="panel"/>
+    <rect x="0" y="13" width="4" height="77" rx="2" fill="#F4B8CF"/>
+    <text x="22" y="31" class="domain">02 | Identity and Access Management</text>
+    <text x="22" y="58" class="skill">Active Directory  •  Microsoft Entra ID  •  Microsoft Authenticator</text>
+    <text x="22" y="82" class="skill">MFA Administration  •  Account Recovery  •  Session Revocation</text>
+  </g>
+
+  <!-- Governance Panel -->
+  <g transform="translate(25,655)">
+    <rect width="850" height="103" rx="12" class="panel"/>
+    <rect x="0" y="13" width="4" height="77" rx="2" fill="#F4B8CF"/>
+    <text x="22" y="31" class="domain">03 | Governance, Risk and Compliance</text>
+    <text x="22" y="58" class="skill">Cybersecurity Policy Review  •  Gap Analysis  •  Risk Documentation</text>
+    <text x="22" y="82" class="skill">Security Awareness  •  Incident Response and Disaster Recovery Concepts</text>
+  </g>
+
+  <!-- Network Security Panel -->
+  <g transform="translate(25,770)">
+    <rect width="850" height="103" rx="12" class="panel"/>
+    <rect x="0" y="13" width="4" height="77" rx="2" fill="#F4B8CF"/>
+    <text x="22" y="31" class="domain">04 | Network Security</text>
+    <text x="22" y="58" class="skill">FortiClient VPN  •  FortiAnalyzer  •  Secure Remote Access</text>
+    <text x="22" y="82" class="skill">Network Troubleshooting  •  Security Log Interpretation</text>
+  </g>
+
+  <!-- Enterprise IT Panel -->
+  <g transform="translate(25,885)">
+    <rect width="850" height="103" rx="12" class="panel"/>
+    <rect x="0" y="13" width="4" height="77" rx="2" fill="#F4B8CF"/>
+    <text x="22" y="31" class="domain">05 | Enterprise IT and Data</text>
+    <text x="22" y="58" class="skill">SQL  •  Microsoft 365  •  Windows  •  Endpoint Deployment</text>
+    <text x="22" y="82" class="skill">Technical Troubleshooting  •  Power BI  •  Excel</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="450" y="1020" text-anchor="middle" class="subtitle">Enterprise Healthcare IT Experience | Professional Portfolio</text>
+
+</svg>
